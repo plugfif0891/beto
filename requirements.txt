@@ -1,0 +1,13 @@
+Flask
+Werkzeug
+pyttsx3 
+pyautogui 
+pywinauto 
+pydub 
+soundfile 
+openai-whisper 
+vosk 
+python-dotenv 
+fuzzywuzzy 
+python-Levenshtein 
+gunicorn 

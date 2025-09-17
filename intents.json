@@ -1,0 +1,74 @@
+{
+  "intents": [
+    {
+      "tag": "abrir_chrome",
+      "patterns": ["abrir chrome", "abrir google chrome", "abrir navegador", "abre o chrome"],
+      "action": "open_chrome"
+    },
+    {
+      "tag": "abrir_site",
+      "patterns": ["abrir site", "abre site", "vai para site"],
+      "action": "open_url"
+    },
+    {
+      "tag": "abrir_gerador_video",
+      "patterns": ["abrir gerador de video", "abre gerador de video", "quero fazer video", "criar video"],
+      "action": "open_video_generator"
+    },
+    {
+      "tag": "abrir_email",
+      "patterns": ["abrir email", "abre o email", "ver emails", "gmail"],
+      "action": "open_email"
+    },
+    {
+      "tag": "abrir_youtube",
+      "patterns": ["abrir youtube", "abre o youtube", "quero assistir video"],
+      "action": "open_youtube"
+    },
+    {
+      "tag": "abrir_whatsapp",
+      "patterns": ["abrir whatsapp", "abre o whatsapp", "mandar mensagem"],
+      "action": "open_whatsapp"
+    },
+    {
+      "tag": "abrir_facebook",
+      "patterns": ["abrir facebook", "abre o facebook", "ver facebook"],
+      "action": "open_facebook"
+    },
+    {
+      "tag": "abrir_google",
+      "patterns": ["abrir google", "fazer pesquisa", "pesquisar no google"],
+      "action": "open_google"
+    },
+    {
+      "tag": "abrir_netflix",
+      "patterns": ["abrir netflix", "ver filme", "assistir serie"],
+      "action": "open_netflix"
+    },
+    {
+      "tag": "abrir_pasta",
+      "patterns": ["abrir pasta downloads", "abrir downloads", "abre a pasta downloads"],
+      "action": "open_downloads"
+    },
+    {
+      "tag": "digitar",
+      "patterns": ["digitar texto", "escrever texto", "digite texto"],
+      "action": "type_text"
+    },
+    {
+      "tag": "fechar_janela",
+      "patterns": ["fechar chrome", "fechar navegador", "fecha a janela"],
+      "action": "close_window"
+    },
+    {
+      "tag": "volume_up",
+      "patterns": ["aumentar volume", "volume mais alto"],
+      "action": "volume_up"
+    },
+    {
+      "tag": "volume_down",
+      "patterns": ["diminuir volume", "reduzir volume"],
+      "action": "volume_down"
+    }
+  ]
+}
